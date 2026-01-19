@@ -49,7 +49,7 @@ jobs:
         run: just install
 
       - name: Cache Vale styles
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: .vale
           key: vale-styles-${{ hashFiles('.vale.ini') }}
